@@ -3,7 +3,7 @@
 
   <h3>Hi, I'm Co Phuoc Vinh — aka <a href="https://cophuocvinh.github.io">Vinh Co</a> 👋</h3>
 
-  <p><i>I build event-driven data platforms, search services and production web products.</i></p>
+  <p><i>Senior Backend Developer (Java) at OCB. I build banking services, event-driven data platforms and search.</i></p>
 
   <a href="https://cophuocvinh.github.io"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=astro&logoColor=ff9e64" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/vinh-cophuoc"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge" alt="LinkedIn" /></a>
@@ -13,7 +13,8 @@
 
 ## 🧑‍💻 About me
 
-- 💼 **Software Engineer** at [YouNet Group](https://younetmedia.com): pipelines that move **millions of messages a day** into a **10K+ collection Solr cluster**, and Java/Lucene search for 6 SEA markets
+- 🏦 **Senior Backend Developer** at [OCB](https://www.ocb.com.vn) (Orient Commercial Bank) since Nov 2026: digital banking services in Java & Spring Boot
+- 💼 Previously **Software Engineer** at [YouNet Group](https://younetmedia.com): pipelines that move **millions of messages a day** into a **10K+ collection Solr cluster**, and Java/Lucene search for 6 SEA markets
 - 🦊 **Freelance full-stack** (part-time): built [EFL](https://efl.vn), an English-learning platform, from scratch — 160+ models, 270+ API routes, ~6,900 tests
 - 🤖 Spec-driven, AI-assisted development: Claude Code, Speckit and my own **MCP servers**
 - 🎓 B.Sc. Software Engineering, FPT University · 📍 Ho Chi Minh City · 🌏 open to remote
