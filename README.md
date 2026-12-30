@@ -21,41 +21,41 @@
 ## 🛠 Tech stack
 
 **Languages** &nbsp;
-![TypeScript](https://img.shields.io/badge/typescript-1a1b27?style=flat-square&logo=typescript&logoColor=7aa2f7)
-![Java](https://img.shields.io/badge/java-1a1b27?style=flat-square&logo=openjdk&logoColor=e0af68)
-![SQL](https://img.shields.io/badge/sql-1a1b27?style=flat-square&logo=mysql&logoColor=7dcfff)
-![C%23](https://img.shields.io/badge/csharp-1a1b27?style=flat-square&logo=dotnet&logoColor=bb9af7)
-![C](https://img.shields.io/badge/c-1a1b27?style=flat-square&logo=c&logoColor=7aa2f7)
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1b27?style=flat-square&logo=typescript&logoColor=7aa2f7)
+![Java](https://img.shields.io/badge/Java-1a1b27?style=flat-square&logo=openjdk&logoColor=e0af68)
+![SQL](https://img.shields.io/badge/SQL-1a1b27?style=flat-square&logo=mysql&logoColor=7dcfff)
+![C#](https://img.shields.io/badge/C%23-1a1b27?style=flat-square&logo=dotnet&logoColor=bb9af7)
+![C](https://img.shields.io/badge/C-1a1b27?style=flat-square&logo=c&logoColor=7aa2f7)
 
 **Backend** &nbsp;
-![NestJS](https://img.shields.io/badge/nestjs-1a1b27?style=flat-square&logo=nestjs&logoColor=f7768e)
-![Node.js](https://img.shields.io/badge/nodejs-1a1b27?style=flat-square&logo=nodedotjs&logoColor=9ece6a)
-![Spring_Boot](https://img.shields.io/badge/springboot-1a1b27?style=flat-square&logo=springboot&logoColor=9ece6a)
-![ASP.NET](https://img.shields.io/badge/aspnet-1a1b27?style=flat-square&logo=dotnet&logoColor=bb9af7)
-![Next.js](https://img.shields.io/badge/nextjs-1a1b27?style=flat-square&logo=nextdotjs&logoColor=c0caf5)
+![NestJS](https://img.shields.io/badge/NestJS-1a1b27?style=flat-square&logo=nestjs&logoColor=f7768e)
+![Node.js](https://img.shields.io/badge/Node.js-1a1b27?style=flat-square&logo=nodedotjs&logoColor=9ece6a)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-1a1b27?style=flat-square&logo=springboot&logoColor=9ece6a)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-1a1b27?style=flat-square&logo=dotnet&logoColor=bb9af7)
+![Next.js](https://img.shields.io/badge/Next.js-1a1b27?style=flat-square&logo=nextdotjs&logoColor=c0caf5)
 
 **Data & messaging** &nbsp;
-![RabbitMQ](https://img.shields.io/badge/rabbitmq-1a1b27?style=flat-square&logo=rabbitmq&logoColor=ff9e64)
-![Apache_Solr](https://img.shields.io/badge/solr-1a1b27?style=flat-square&logo=apachesolr&logoColor=f7768e)
-![Lucene](https://img.shields.io/badge/lucene-1a1b27?style=flat-square&logo=apachelucene&logoColor=7dcfff)
-![BigQuery](https://img.shields.io/badge/bigquery-1a1b27?style=flat-square&logo=googlebigquery&logoColor=7aa2f7)
-![Redis](https://img.shields.io/badge/redis-1a1b27?style=flat-square&logo=redis&logoColor=f7768e)
-![MongoDB](https://img.shields.io/badge/mongodb-1a1b27?style=flat-square&logo=mongodb&logoColor=9ece6a)
-![MySQL](https://img.shields.io/badge/mysql-1a1b27?style=flat-square&logo=mysql&logoColor=7dcfff)
-![Elasticsearch](https://img.shields.io/badge/es-1a1b27?style=flat-square&logo=elasticsearch&logoColor=e0af68)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-1a1b27?style=flat-square&logo=rabbitmq&logoColor=ff9e64)
+![Apache Solr](https://img.shields.io/badge/Apache_Solr-1a1b27?style=flat-square&logo=apachesolr&logoColor=f7768e)
+![Lucene](https://img.shields.io/badge/Lucene-1a1b27?style=flat-square&logo=apachelucene&logoColor=7dcfff)
+![BigQuery](https://img.shields.io/badge/BigQuery-1a1b27?style=flat-square&logo=googlebigquery&logoColor=7aa2f7)
+![Redis](https://img.shields.io/badge/Redis-1a1b27?style=flat-square&logo=redis&logoColor=f7768e)
+![MongoDB](https://img.shields.io/badge/MongoDB-1a1b27?style=flat-square&logo=mongodb&logoColor=9ece6a)
+![MySQL](https://img.shields.io/badge/MySQL-1a1b27?style=flat-square&logo=mysql&logoColor=7dcfff)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-1a1b27?style=flat-square&logo=elasticsearch&logoColor=e0af68)
 
 **Frontend** &nbsp;
-![React](https://img.shields.io/badge/react-1a1b27?style=flat-square&logo=react&logoColor=7dcfff)
-![Tailwind_CSS](https://img.shields.io/badge/tw-1a1b27?style=flat-square&logo=tailwindcss&logoColor=7dcfff)
-![Chrome_MV3](https://img.shields.io/badge/chrome-1a1b27?style=flat-square&logo=googlechrome&logoColor=7aa2f7)
+![React](https://img.shields.io/badge/React-1a1b27?style=flat-square&logo=react&logoColor=7dcfff)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1a1b27?style=flat-square&logo=tailwindcss&logoColor=7dcfff)
+![Chrome MV3](https://img.shields.io/badge/Chrome_MV3-1a1b27?style=flat-square&logo=googlechrome&logoColor=7aa2f7)
 
 **Infra & AI** &nbsp;
-![Docker](https://img.shields.io/badge/docker-1a1b27?style=flat-square&logo=docker&logoColor=7aa2f7)
-![Kubernetes](https://img.shields.io/badge/k8s-1a1b27?style=flat-square&logo=kubernetes&logoColor=7aa2f7)
-![GitHub_Actions](https://img.shields.io/badge/gha-1a1b27?style=flat-square&logo=githubactions&logoColor=c0caf5)
-![Cloudflare](https://img.shields.io/badge/cf-1a1b27?style=flat-square&logo=cloudflare&logoColor=ff9e64)
-![Claude](https://img.shields.io/badge/claude-1a1b27?style=flat-square&logo=claude&logoColor=ff9e64)
-![MCP](https://img.shields.io/badge/mcp-1a1b27?style=flat-square&logo=modelcontextprotocol&logoColor=c0caf5)
+![Docker](https://img.shields.io/badge/Docker-1a1b27?style=flat-square&logo=docker&logoColor=7aa2f7)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1a1b27?style=flat-square&logo=kubernetes&logoColor=7aa2f7)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a1b27?style=flat-square&logo=githubactions&logoColor=c0caf5)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-1a1b27?style=flat-square&logo=cloudflare&logoColor=ff9e64)
+![Claude](https://img.shields.io/badge/Claude-1a1b27?style=flat-square&logo=claude&logoColor=ff9e64)
+![MCP](https://img.shields.io/badge/MCP-1a1b27?style=flat-square&logo=modelcontextprotocol&logoColor=c0caf5)
 
 ## 🚀 Featured
 
