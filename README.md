@@ -72,6 +72,12 @@
 | [sidanman.com](https://sidanman.com) | Coupon & deals site, self-hosted on a VPS |
 | [cophuocvinh.github.io](https://github.com/CoPhuocVinh/cophuocvinh.github.io) | This portfolio: Astro, Bun, Tailwind |
 
+## 📜 Certifications
+
+- [Project Management Principles and Practices Specialization](https://www.coursera.org/verify/specialization/AEWPZF58XY8E) — University of California, Irvine
+- [Software Development Lifecycle Specialization](https://www.coursera.org/verify/specialization/DRGLBVGL6SRF) — University of Minnesota
+- [+10 Coursera courses](https://cophuocvinh.github.io/about): Agile, Lean, quality software, project risk, user needs, HTML/CSS/JS, networks
+
 ## 🐍 Contributions
 
 <picture>
