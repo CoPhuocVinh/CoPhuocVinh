@@ -3,7 +3,7 @@
 
   <h3>Hi, I'm Co Phuoc Vinh — aka <a href="https://cophuocvinh.github.io">Vinh Co</a> 👋</h3>
 
-  <p><i>Senior Backend Developer (Java) at OCB. I build banking services, event-driven data platforms and search.</i></p>
+  <p><i>Software Engineer at OCB. I design and build systems end to end: banking services, event-driven data platforms and search.</i></p>
 
   <a href="https://cophuocvinh.github.io"><img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=astro&logoColor=ff9e64" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/vinh-cophuoc"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge" alt="LinkedIn" /></a>
@@ -13,9 +13,9 @@
 
 ## 🧑‍💻 About me
 
-- 🏦 **Senior Backend Developer** at [OCB](https://www.ocb.com.vn) (Orient Commercial Bank) since Nov 2026: digital banking services in Java & Spring Boot
+- 🏦 **Software Engineer** at [OCB](https://www.ocb.com.vn) (Orient Commercial Bank) since Nov 2026: digital banking systems
 - 💼 Previously **Software Engineer** at [YouNet Group](https://younetmedia.com): pipelines that move **millions of messages a day** into a **10K+ collection Solr cluster**, and Java/Lucene search for 6 SEA markets
-- 🦊 **Freelance full-stack** (part-time): built [EFL](https://efl.vn), an English-learning platform, from scratch — 160+ models, 270+ API routes, ~6,900 tests
+- 🦊 **Freelance** (part-time): built the whole [EFL](https://efl.vn) system, an English-learning platform, from scratch — 160+ models, 270+ API routes, ~6,900 tests
 - 🤖 Spec-driven, AI-assisted development: Claude Code, Speckit and my own **MCP servers**
 - 🎓 B.Sc. Software Engineering, FPT University · 📍 Ho Chi Minh City · 🌏 open to remote
 
@@ -23,10 +23,14 @@
 
 **Languages** &nbsp;
 ![TypeScript](https://img.shields.io/badge/TypeScript-1a1b27?style=flat-square&logo=typescript&logoColor=7aa2f7)
+![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=flat-square&logo=javascript&logoColor=e0af68)
 ![Java](https://img.shields.io/badge/Java-1a1b27?style=flat-square&logo=openjdk&logoColor=e0af68)
-![SQL](https://img.shields.io/badge/SQL-1a1b27?style=flat-square&logo=mysql&logoColor=7dcfff)
 ![C#](https://img.shields.io/badge/C%23-1a1b27?style=flat-square&logo=dotnet&logoColor=bb9af7)
+![Python](https://img.shields.io/badge/Python-1a1b27?style=flat-square&logo=python&logoColor=e0af68)
+![Go](https://img.shields.io/badge/Go-1a1b27?style=flat-square&logo=go&logoColor=7dcfff)
+![Rust](https://img.shields.io/badge/Rust-1a1b27?style=flat-square&logo=rust&logoColor=ff9e64)
 ![C](https://img.shields.io/badge/C-1a1b27?style=flat-square&logo=c&logoColor=7aa2f7)
+![SQL](https://img.shields.io/badge/SQL-1a1b27?style=flat-square&logo=mysql&logoColor=7dcfff)
 
 **Backend** &nbsp;
 ![NestJS](https://img.shields.io/badge/NestJS-1a1b27?style=flat-square&logo=nestjs&logoColor=f7768e)
